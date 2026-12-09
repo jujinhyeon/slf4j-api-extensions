@@ -2,7 +2,7 @@
 
 > Kotlin 1.9.25 compiler plugin. Annotate a class with `@io.github.harryjhin.slf4j.ktx.Slf4j` and the plugin synthesizes its `Companion` with an internal `log: Logger` plus `trace`/`debug`/`info`/`warn`/`error × 2`. User class body untouched. Lazy: `if (log.isXxxEnabled) log.xxx(message())`. 1-hop meta-annotation trigger. Spring integration via a separate Gradle plugin. K1 and K2 both registered. Branch `1.9.25-release`; rewrite from the legacy `slf4j-extensions` modules — see CHANGELOG.md.
 
-Documentation: https://github.com/HarryJhin/slf4j-api-extensions
+Documentation: https://github.com/jujinhyeon/slf4j-api-extensions
 
 ## The Problem
 
