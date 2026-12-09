@@ -53,7 +53,7 @@ configure(listOf(
                 pom {
                     name.set(artifactId)
                     description.set(project.description ?: "Kotlin compiler plugin that injects SLF4J Logger into classes")
-                    url.set("https://github.com/HarryJhin/slf4j-api-extensions")
+                    url.set("https://github.com/jujinhyeon/slf4j-api-extensions")
                     licenses {
                         license {
                             name.set("MIT License")
@@ -67,7 +67,7 @@ configure(listOf(
                         }
                     }
                     scm {
-                        url.set("https://github.com/HarryJhin/slf4j-api-extensions")
+                        url.set("https://github.com/jujinhyeon/slf4j-api-extensions")
                     }
                 }
             }
